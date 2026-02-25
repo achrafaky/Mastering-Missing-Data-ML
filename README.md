@@ -28,8 +28,10 @@ This project explores and benchmarks **three core strategies** for handling miss
 ## 📊 Results & Visualization
 *Here is a visual comparison of the Mean Absolute Error (MAE) for each approach. As expected, providing the model with an indicator column (Approach 3) yields the most accurate predictions (the lowest error)!*
 
-> 💡 **Visualization:** > *(Drag and drop your `comparison of MAE by missing Value strategy.png` image right here!)*
+> 💡 **Visualization:**
+<br>
 
+![Graphique MAE](comparison%20of%20MAE%20by%20missing%20Value%20strategy.png)
 ---
 
 ## 🛠️ How to Run This Locally
